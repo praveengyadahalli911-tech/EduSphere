@@ -1,0 +1,25 @@
+# Backend
+node_modules
+dist
+.env
+
+# Frontend
+frontend/node_modules
+frontend/dist
+
+# Docker
+.dockerignore
+docker-compose.yml
+
+# IDE
+.vscode
+.idea
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
